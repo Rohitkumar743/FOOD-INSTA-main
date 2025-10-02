@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: food-insta-backend
+    env: node
+    buildCommand: "cd Backend && npm install"
+    startCommand: "cd Backend && npm run dev"
+    plan: free
